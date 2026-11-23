@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "version": "1.0.1",
+      "date": "2026-11-23",
+      "title": "伝わり方コーチと、写真を見せて話せる画像トーク",
+      "summary": "英語の「伝わり方」がわかるコーチと、写真を見せてキャラと話せる画像トークを追加しました。",
+      "download": {
+        "file": "TomoNexus-1.0.1-win.zip",
+        "sha256": "6394DC54F03770E1294F1338ACCFD1777616D17750EA174F4C737D00250699D1",
+        "virustotal": "https://www.virustotal.com/gui/file/6394dc54f03770e1294f1338accfd1777616d17750ea174f4c737d00250699d1",
+        "scans": [
+          { "label": "本体 TomoNexus.exe", "url": "https://www.virustotal.com/gui/file/ee9576243457a61281f8f867e70d4746eba562a332711385c458ef93a23f85f3" },
+          { "label": "tomo-backend.exe", "url": "https://www.virustotal.com/gui/file/eeec38dadcab645259512e4530ea569931a75edb4a7f857c8704c46cf2318db9" }
+        ]
+      },
+      "changes": [
+        { "type": "new", "text": "伝わり方コーチ：自分の英語が相手にどう聞こえているかを日本語で表示。やわらかい言い方などの言い換えも" },
+        { "type": "new", "text": "直訳の表示（任意）：自分の英語が、文字どおりには何と言っているかを確認できる" },
+        { "type": "new", "text": "伝わり方のクセを振り返りに表示し、単語帳・瞬発トレーニングで練習できるように" },
+        { "type": "new", "text": "画像トーク：写真やスクショをチャットに見せて、キャラと話せる（Talk・Memo）" },
+        { "type": "new", "text": "見せた写真を記憶として保存し、あとの会話で思い出す。アルバムタブで一覧・削除" },
+        { "type": "new", "text": "Memo では写真をメモに取り込み、プロジェクトの内容もふまえてまとめる" },
+        { "type": "improve", "text": "Talk の返事の速さと、記憶をふまえた会話の自然さを改善" },
+        { "type": "improve", "text": "セキュリティを見直し（ライブラリの更新、アプリ内の通信の保護など）" }
+      ]
+    },
+    {
       "version": "1.0.0",
       "date": "2026-11-01",
       "title": "初回リリース",
