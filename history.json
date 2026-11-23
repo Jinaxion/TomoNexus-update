@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "1.0.2",
+      "date": "2026-11-23",
+      "title": "会話中に、意図せずデモが始まらないように",
+      "summary": "ふつうの会話の中の言葉で、開発用のデモが始まってしまうことがある不具合を直しました。",
+      "download": {
+        "file": "TomoNexus-1.0.2-win.zip",
+        "sha256": "BCB7677371EF9E0403F093AB40C278D79E171B1EDA1EC976810193EBE3369CFA",
+        "virustotal": "https://www.virustotal.com/gui/file/bcb7677371ef9e0403f093ab40c278d79e171b1eda1ec976810193ebe3369cfa",
+        "scans": [
+          { "label": "本体 TomoNexus.exe", "url": "https://www.virustotal.com/gui/file/838ab0145d1f96653f257ed48e4bb27180ed2ed5a73b31804bf0650970f432ff" },
+          { "label": "tomo-backend.exe", "url": "https://www.virustotal.com/gui/file/ba4416ae974950855339a66819ecef99f5cec1100e32dd32f3313e7fa8e976c6" }
+        ]
+      },
+      "changes": [
+        { "type": "fix", "text": "「デモを見せて」「show the demo」などの言葉で、開発用のデモが始まってしまうことがあったのを修正" }
+      ]
+    },
+    {
       "version": "1.0.1",
       "date": "2026-11-23",
       "title": "伝わり方コーチと、写真を見せて話せる画像トーク",
