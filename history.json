@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "version": "1.1.0",
+      "date": "2026-12-15",
+      "title": "3D の部屋で、キャラと過ごせるように",
+      "summary": "3D 空間でキャラと話せるようになりました。2画面向けのレイアウト、省電力、メモと聞き書きの使い勝手も改善しています。",
+      "download": {
+        "file": "TomoNexus-1.1.0-win.zip",
+        "sha256": "CF889746E5D8D3749F0CFD1A7674203900B9F2D2CECAC08EDE9B636B2C7F152A",
+        "virustotal": "https://www.virustotal.com/gui/file/cf889746e5d8d3749f0cfd1a7674203900b9f2d2cecac08ede9b636b2c7f152a",
+        "scans": [
+          { "label": "本体 TomoNexus.exe", "url": "https://www.virustotal.com/gui/file/268e66324e19e4efa644dd61332e89e625db86051a681ea91039924ffd1f1ce0" },
+          { "label": "tomo-backend.exe", "url": "https://www.virustotal.com/gui/file/01fe83dca16df314a96431887e436ace2a3849c8104d3bb832266e2f0906272f" }
+        ]
+      },
+      "changes": [
+        { "type": "new", "text": "3D 空間でキャラと話せるようになりました（7 つの部屋。体験版は 1 部屋）" },
+        { "type": "new", "text": "2 画面向けに、3D の部屋を別のウィンドウに出すレイアウトを追加" },
+        { "type": "improve", "text": "使っていないあいだは描画を休ませ、PC が熱くなりにくくなりました" },
+        { "type": "improve", "text": "メモの入口を「メモを始める」にまとめ、メモの道具を 1 段に整理" },
+        { "type": "improve", "text": "聞き書きで見せた画像を、関係する見出しにすぐ貼るように" },
+        { "type": "improve", "text": "設定画面を［保存して閉じる］に。保存し忘れの確認と、設定の控え" },
+        { "type": "notice", "text": "使う機会の少なかった機能を整理しました（メモの読み上げ、声で聞き書きを始める掛け声など）" },
+        { "type": "fix", "text": "相づちのあとにキャラが黙る、合図の文字がチャットに出る、などの不具合を修正" }
+      ]
+    },
+    {
       "version": "1.0.2",
       "date": "2026-11-23",
       "title": "会話中に、意図せずデモが始まらないように",
