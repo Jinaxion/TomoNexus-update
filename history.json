@@ -7,11 +7,11 @@
       "summary": "3D 空間でキャラと話せるようになりました。2画面向けのレイアウト、省電力、メモと聞き書きの使い勝手も改善しています。",
       "download": {
         "file": "TomoNexus-1.1.0-win.zip",
-        "sha256": "CF889746E5D8D3749F0CFD1A7674203900B9F2D2CECAC08EDE9B636B2C7F152A",
-        "virustotal": "https://www.virustotal.com/gui/file/cf889746e5d8d3749f0cfd1a7674203900b9f2d2cecac08ede9b636b2c7f152a",
+        "sha256": "2CB090D6B8B755394A17AB0FD658A269866EB2102B3CC13E4225BE6E84E7B2D3",
+        "virustotal": "https://www.virustotal.com/gui/file/2cb090d6b8b755394a17ab0fd658a269866eb2102b3cc13e4225be6e84e7b2d3",
         "scans": [
-          { "label": "本体 TomoNexus.exe", "url": "https://www.virustotal.com/gui/file/268e66324e19e4efa644dd61332e89e625db86051a681ea91039924ffd1f1ce0" },
-          { "label": "tomo-backend.exe", "url": "https://www.virustotal.com/gui/file/01fe83dca16df314a96431887e436ace2a3849c8104d3bb832266e2f0906272f" }
+          { "label": "本体 TomoNexus.exe", "url": "https://www.virustotal.com/gui/file/0b633ea53edd63ba2c6c4df4f4972e419b675b607f5b22a4519b36600a3fd2ac" },
+          { "label": "tomo-backend.exe", "url": "https://www.virustotal.com/gui/file/732be3705902d532881186036f3e3b60f57d611a62a3748a819f9e6ef369d23f" }
         ]
       },
       "changes": [
